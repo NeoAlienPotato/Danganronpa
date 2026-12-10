@@ -115,6 +115,7 @@ body {
     margin: 0 auto;
     gap: 10px;
     text-align: center;
+    margin-top: 5%;
 }
 
 main {
@@ -150,7 +151,9 @@ main {
 footer {
     background-color: black;
     color: white;
-    margin-top: 170px;
+    margin-top: 5%;
+    padding: 2%;
+    font-size: 24px;
 }
 
 

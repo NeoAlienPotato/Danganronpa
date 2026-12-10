@@ -98,8 +98,8 @@ form {
     padding: 20px;
     margin: 0 auto;
     border: 5px solid black;
-    width: 40%;
-    margin-bottom: 40px; 
+    width: 30%;
+    margin-top: 5%; 
     background-color: white;
 }
 
@@ -109,6 +109,7 @@ legend {
 
 label, legend {
     font-family: 'Share Tech Mono', 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding-bottom: 5%;
 }
 
 input, select, fieldset {
@@ -142,8 +143,9 @@ footer {
     background-color: black;
     color: white;
     text-align: center;
-    height: 200px;
-    padding-top: 100px;
+    /* height: 200px; */
+    padding: 2%;
     font-size: 24px;
+    margin-top: 5%;
 }
 

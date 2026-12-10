@@ -102,8 +102,10 @@ body {
 footer {
     background-color: black;
     color: white;
-    margin-top: 30px;
+    /* margin-top: 30px; */
+    padding: 2%;
     text-align: center;
+    font-size: 24px;
 }
 
 p {
@@ -127,18 +129,65 @@ h2 {
     row-gap: 20px;
 }
 
+@media (max-width: 500px) {
+    .image_gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 501px) and (max-width: 700px) {
+    .image_gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 701px) and (max-width: 1099px) {
+    .image_gallery {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
 .fanart_img {
-    width: 80%;
-    height: 250px;
+    width: 90%;
+    height: 350px;
 }
 
 .coverart_img {
     width: 32%;
     /* height: 250px; */
     text-align: center;
+    padding-bottom: 2%;
 }
 
 figure {
     /* display: inline-block; */
     text-align: center;
 }
+
+table {
+    width: 60%;
+    text-align: center;
+    margin: auto auto;
+    /* margin-right: auto; */
+    background-color: #FC0FC0;
+    color: white;
+    border: 3px solid black;
+}
+
+table, tr, th, td {
+    padding: 15px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: solid blueviolet;
+}
+
+th {
+    font-family: 'Russo One', 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+td {
+    font-family: 'Share Tech Mono', 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
